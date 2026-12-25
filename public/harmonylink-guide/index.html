@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>HarmonyLink｜会員の方へ　新しい画面の使い方</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#503225;--rust:#ab400d;--edge:#efdfce;--leaf:#396b53;--book:Georgia,"Yu Mincho","Hiragino Mincho ProN",serif}
+body{margin:0;background:#fdf8ef;color:var(--ink);font:16px/1.85 "Hiragino Sans","Yu Gothic Medium",Meiryo,sans-serif;overflow-wrap:anywhere}
+main,footer{max-width:766px;margin:auto;padding:0 22px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+header b{font:bold 25px var(--book);display:flex;align-items:center;gap:7px}
+header a{color:#80512f;font-size:14px;text-underline-offset:5px;padding:8px 0}
+.hero{width:100%;height:clamp(156px,31vw,254px);display:block;object-fit:cover;object-position:50% 59%;border-radius:24px 24px 0 0}
+.intro{background:#fffefb;border-radius:24px;box-shadow:0 8px 28px #9a651611;overflow:hidden}
+.welcome{text-align:center;padding:24px 16px 27px}
+small{font-size:14px;font-weight:bold;color:var(--rust)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--book);line-height:1.55}
+h1{font-size:clamp(23px,4.8vw,32px);margin:6px 0 13px}
+strong{color:var(--rust)}
+.welcome p{line-height:1.8}
+.welcome strong{background:linear-gradient(transparent 65%,#ffe8b1 65%)}
+h2{font-size:24px;text-align:center;margin:38px 0 19px}
+h2:before,h2:after{content:"";display:inline-block;width:20px;height:1px;background:#dda772;vertical-align:middle;margin:0 13px}
+article,.help{padding:0 30px;background:white;border-radius:22px;border:1px solid var(--edge)}
+section{padding:26px 0}
+section+section,details+details{border-top:1px solid var(--edge)}
+h3{font-size:21px;display:flex;align-items:center;gap:12px;margin-bottom:12px}
+h3 i{font: bold 19px Georgia;display:grid;place-items:center;background:#ffecd6;color:var(--rust);width:36px;height:36px;border-radius:50%}
+p+p{margin-top:8px}
+a{color:var(--rust);text-underline-offset:4px}
+.note{background:#f0f6eb;border-radius:13px;padding:12px 16px;color:#35583f;font-size:15px;margin-top:15px}
+.try{background:#fff9f0;border:1px solid #f0ddc4;border-radius:15px;padding:16px;margin:16px 0 12px;text-align:center}
+.try small{display:block;color:#805134;font-size:13px}
+.choices{display:flex;gap:8px;margin:12px auto;max-width:440px}
+button{font:inherit;font-weight:bold;cursor:pointer}
+.choices button{flex:1;border:1px solid var(--edge);background:#fff;border-radius:12px;color:var(--ink);padding:10px 0;font-size:14px;line-height:1.55}
+.choices b{display:block;margin:0 auto 5px;font-size:21px;border-radius:50%;width:32px;line-height:32px;background:#29745b;color:white}
+.choices button:nth-child(2) b{background:#ffdc64;color:#624209;border-radius:7px}
+.choices button:last-child b{background:#ac2950}
+.choices button[aria-pressed=true]{outline:2px solid var(--rust);background:#fff1d8}
+output{display:block;font-size:14px;color:#674632}
+#clear{background:none;color:var(--rust);border:0;padding:9px;text-decoration:underline;font-size:14px}
+summary{font-weight:bold;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:18px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";color:var(--rust);font-size:21px}
+details[open] summary:after{content:"−"}
+details p{padding-bottom:18px}
+footer{text-align:center;padding:28px 20px 42px;font-size:14px}
+footer p{margin:16px 0}
+.cta{display:block;max-width:350px;margin:auto;background:#b74206;color:#fff;border-radius:14px;padding:13px 12px;text-decoration:none;font-size:17px;font-weight:bold}
+:focus-visible{outline:3px solid #275876!important;outline-offset:4px}
+@media(max-width:530px){main{padding:0 13px}header{padding:10px 3px}header b{font-size:20px}header svg{width:38px}header a{font-size:13px}.welcome{padding:19px 9px 23px}.welcome p{font-size:15px}article,.help{padding:0 17px}h2{font-size:21px;margin:30px 0 15px}h3{font-size:19px;gap:8px}section{padding:21px 0}.try{padding:13px 7px}.choices{gap:5px}.choices button{font-size:13px}.note{padding:12px}.choices span{display:block}}
+@media print{details:not([open])>*{display:block}section,details{break-inside:avoid}.cta,#clear{display:none}body{background:white}}
+</style></head>
+<body><main id="top"><header><b><svg aria-hidden="true" width="47" height="36" viewBox="0 0 60 42"><g stroke="#e79529" stroke-width="2.4" stroke-linecap="round"><path d="M30 2v5M17 5l3 5M43 5l-3 5M7 13l6 3M53 13l-6 3"/><path fill="#ffc350" d="M17 24a13 13 0 0 1 26 0Q30 19 17 24Z"/></g><path fill="none" stroke="#9a5f31" stroke-width="3" d="M6 32Q30 13 54 32M6 40Q30 21 54 40M9 30v8m10-14v8m11-10v8m11-6v8m10-2v8"/></svg>HarmonyLink</b><a href="#help">困ったときは</a></header>
+<div class="intro"><img class="hero" alt="" src="meadow.webp">
+<div class="welcome"><small>2027年1月1日 午前0時　リニューアル予定</small>
+<h1>会員の皆さまへ</h1>
+<p>日程の入力や、支援員とのやりとりが<br>見やすくなります。</p>
+<p><strong>再登録は必要ありません。</strong><br>いつものメールアドレスと<br>パスワードでお入りください。</p></div></div>
+<h2>新しい画面の使い方</h2>
+<article>
+<section><h3><i>1</i>ログインする</h3>
+<p>「会員ログイン」を押して、メールアドレスとパスワードを入力します。</p>
+<div class="note"><b>「メール確認」が出たときだけ</b><br>「確認メールを送信」を押し、届いたメールのリンクを開きます。元の画面に戻って「確認が済みました」を押してください。</div>
+<p><a href="#mail" data-open="mail">メールが届かないとき</a></p></section>
+<section><h3><i>2</i>ご都合を伝える</h3>
+<p>「日程の回答」から、ご自分の案件を開きます。カレンダーの日付を押して、○・△・×のどれかを選びます。</p>
+<div class="try"><small>練習用です。回答は送られません。</small>
+<div class="choices" role="group" aria-label="日程の回答を練習">
+<button type="button" aria-pressed="false"><b>○</b>都合が<span>つく</span></button>
+<button type="button" aria-pressed="false"><b>△</b>やや都合が<span>つく</span></button>
+<button type="button" aria-pressed="false"><b>×</b>都合が<span>悪い</span></button></div>
+<output id="result">どれかひとつ、押してみてください。</output>
+<button id="clear" type="button" hidden>この日の回答を解除</button></div>
+<p>実際のカレンダーでは、選ぶと自動で保存されます。「回答を保存しました」と出たら完了です。</p>
+<p>変更するときは、同じ日をもう一度押します。取り消すときは「この日の回答を解除」を選びます。</p>
+<p class="note">回答した時点では、面会日はまだ決まっていません。支援員からの連絡をお待ちください。</p></section>
+<section><h3><i>3</i>支援員に連絡する</h3>
+<p>カレンダーの上にある「連絡・問い合わせ」を開きます。伝えたいことを書き、「問い合わせを送る」を押してください。</p>
+<p>支援員からの返信も、同じ画面で読めます。</p></section>
+</article>
+<h2 id="help">困ったときは</h2>
+<div class="help">
+<details id="mail"><summary>メールが届きません</summary><p>まず<strong>迷惑メールフォルダ</strong>をご確認ください。受信箱で「アイエムアイ」と検索してみてください。見つからないときは、入力したアドレスを確認し、少し時間をおいてからお試しください。</p></details>
+<details><summary>パスワードを忘れました</summary><p>新しいログイン画面で「パスワードをお忘れの方」を押します。登録したメールアドレスを入力し、「再設定メールを送る」を押してください。メールのリンクから新しいパスワードを決められます。</p></details>
+<details><summary>案件が表示されません</summary><p>以前のリンクから開いたときは、ログイン後に案件を選び直してください。それでも見つからないときは、再登録せず、いつもの連絡方法で担当支援員にお知らせください。</p></details>
+<details><summary>LINEからうまく開けません</summary><p>このページのURLをコピーして、スマートフォンのSafariやChromeに貼り付けて開いてみてください。</p></details>
+</div>
+</main><footer><a class="cta" href="https://be-dwarf.com/harmonylink/">HarmonyLinkを開く　→</a>
+<p>切り替え前は、今の画面が開きます。</p>
+<p>ご不明な点は、いつでも担当支援員へ。<br>パスワードや確認メールのリンクは<br>誰にも送らないでください。</p>
+<a href="#top">ページの上へ戻る</a><p>一般社団法人アイエムアイ</p></footer>
+<script>
+const buttons=[...document.querySelectorAll('.choices button')],out=document.querySelector('output'),clearButton=document.getElementById('clear')
+function choose(index){
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)))
+ out.textContent=index<0?'回答を解除しました。':'「'+buttons[index].textContent+'」を選びました。'
+ clearButton.hidden=index<0
+}
+buttons.forEach((b,i)=>b.onclick=()=>choose(i))
+clearButton.onclick=()=>{choose(-1);buttons[0].focus()}
+document.querySelector('[data-open]').onclick=()=>{document.getElementById('mail').open=true}
+if(location.hash==='#mail')document.getElementById('mail').open=true
+</script></body></html>
