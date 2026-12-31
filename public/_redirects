@@ -1,3 +1,6 @@
 /parking2/* https://be-dwarf.com/parking3/ 301!
-/harmonylink/*    /harmonylink/index.html   200
+/harmonylink /hl-maintenance.html 200!
+/harmonylink/* /hl-maintenance.html 200!
+/harmonylink_v2 /hl-maintenance.html 200!
+/harmonylink_v2/* /hl-maintenance.html 200!
 /* /index.html 200
